@@ -1,4 +1,4 @@
-# Guess the Number
+# Guess the Number test
 
 A simple browser game where you try to guess a secret number between 1 and 10. You have 3 guesses. After each wrong guess, you get a "Too high!" or "Too low!" hint.
 
